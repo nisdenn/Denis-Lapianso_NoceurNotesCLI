@@ -1,0 +1,20 @@
+node_modules/
+npm-debug.log*
+
+.env
+.env.*
+
+coverage/
+.nyc_output/
+
+dist/
+build/
+
+.DS_Store
+Thumbs.db
+
+*.zip
+*.tgz
+
+# Do not include Git history when exporting this project as a ZIP.
+.git/

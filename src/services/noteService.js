@@ -1,0 +1,59 @@
+const { NOTE_EXTENSION } = require('../config/config');
+const storage = require('../storage/fileStorage');
+const { formatNote, normalizeTitle, toFileName } = require('../utils/formatter');
+
+function createNote(titleInput, contentInput) {
+  const title = normalizeTitle(titleInput);
+  const content = contentInput.trim();
+  const fileName = toFileName(title, NOTE_EXTENSION);
+
+  if (!title || !fileName) {
+    throw new Error('EMPTY_TITLE');
+  }
+
+  if (!content) {
+    throw new Error('EMPTY_CONTENT');
+  }
+
+  if (storage.noteExists(fileName)) {
+    throw new Error('NOTE_EXISTS');
+  }
+
+  storage.writeNote(fileName, formatNote(title, content));
+  return fileName;
+}
+
+function listNotes() {
+  return storage.listNoteFiles();
+}
+
+function readNote(titleOrFileName) {
+  const fileName = toFileName(titleOrFileName, NOTE_EXTENSION);
+
+  if (!fileName || !storage.noteExists(fileName)) {
+    throw new Error('NOTE_NOT_FOUND');
+  }
+
+  return {
+    fileName,
+    content: storage.readNote(fileName),
+  };
+}
+
+function deleteNote(titleOrFileName) {
+  const fileName = toFileName(titleOrFileName, NOTE_EXTENSION);
+
+  if (!fileName || !storage.noteExists(fileName)) {
+    throw new Error('NOTE_NOT_FOUND');
+  }
+
+  storage.deleteNote(fileName);
+  return fileName;
+}
+
+module.exports = {
+  createNote,
+  listNotes,
+  readNote,
+  deleteNote,
+};

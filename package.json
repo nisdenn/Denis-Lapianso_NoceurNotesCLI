@@ -1,1 +1,30 @@
-{"name":"markdown-notes-cli","version":"1.0.0","main":"index.js","scripts":{"start":"node index.js"}}
+{
+  "name": "noceur-notes-cli",
+  "version": "1.0.0",
+  "description": "Modern Markdown notes CLI for creating, reading, listing, and deleting local notes.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node tests/smoke.test.js"
+  },
+  "keywords": [
+    "markdown",
+    "cli",
+    "notes",
+    "nodejs",
+    "terminal"
+  ],
+  "author": "Denis Lapianso",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nisdenn/NoceurNotesCLI.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nisdenn/NoceurNotesCLI/issues"
+  },
+  "homepage": "https://github.com/nisdenn/NoceurNotesCLI#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
