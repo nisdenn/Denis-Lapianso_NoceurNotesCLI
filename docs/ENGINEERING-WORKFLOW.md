@@ -29,10 +29,10 @@ Review
 Release
   |
   v
-Next Sprint
+Next Release
 ```
 
-## Standard Checklist
+## Definition of Done
 
 - Create a feature branch with `feature/<name>`.
 - Write or update requirements.
@@ -44,6 +44,27 @@ Next Sprint
 - Open a pull request.
 - Review before merging to `main`.
 - Tag the release with `vX.Y.Z` when the version changes.
+
+## Open Source Flow
+
+```text
+Issue
+  |
+  v
+Milestone
+  |
+  v
+Pull Request
+  |
+  v
+Review
+  |
+  v
+Merge
+  |
+  v
+Release
+```
 
 ## Versioning
 

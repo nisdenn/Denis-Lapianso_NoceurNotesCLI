@@ -1,8 +1,8 @@
 # Roadmap
 
-## Sprint 1 - v1.0.0
+## v1.0.0 - Initial Release
 
-Status: Done
+Status: Released
 
 - Project setup.
 - Clean architecture refactor.
@@ -11,11 +11,9 @@ Status: Done
 - Smoke test.
 - Release `v1.0.0`.
 
-## Sprint 2 - v1.1.0
+## v1.1.0 - Search Notes
 
-Status: Current
-
-Target: Search Notes
+Status: In review
 
 ### User Story
 
@@ -40,11 +38,15 @@ src/services/noteService.js
 src/storage/fileStorage.js
 ```
 
-## Future Sprints
+## Future Releases
 
 - v1.2.0 Tags.
 - v1.3.0 Favorite notes.
 - v1.4.0 Archive notes.
 - v1.5.0 Statistics.
 - v2.0.0 Markdown preview with styled CLI output.
+- v2.1.0 Configuration file.
+- v2.2.0 Themes.
+- v3.0.0 Plugin system.
+- v4.0.0 Cloud sync.
 - Future: global install with `npm install -g noceur-notes-cli` and the `nnote` command.

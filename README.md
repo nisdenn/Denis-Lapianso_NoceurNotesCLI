@@ -131,6 +131,8 @@ NoceurNotesCLI/
 
 Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
+This project follows a lightweight open-source workflow with issues, milestones, pull requests, reviews, and tagged releases.
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
