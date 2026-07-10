@@ -20,9 +20,7 @@ function toFileName(title, extension) {
     return '';
   }
 
-  return baseName.toLowerCase().endsWith(extension)
-    ? baseName
-    : `${baseName}${extension}`;
+  return baseName.toLowerCase().endsWith(extension) ? baseName : `${baseName}${extension}`;
 }
 
 module.exports = {

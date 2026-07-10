@@ -34,9 +34,7 @@ function searchNotes(queryInput) {
     return [];
   }
 
-  return storage
-    .listNoteFiles()
-    .filter((fileName) => fileName.toLowerCase().includes(query));
+  return storage.listNoteFiles().filter((fileName) => fileName.toLowerCase().includes(query));
 }
 
 function readNote(titleOrFileName) {

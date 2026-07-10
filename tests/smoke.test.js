@@ -1,12 +1,24 @@
 const assert = require('assert');
+const { after, before, test } = require('node:test');
 
-const noteService = require('../src/services/noteService');
+const { cleanupTempNotesDir, useTempNotesDir } = require('./helpers/testNotesDir');
 
-const title = `Smoke Test ${Date.now()}`;
-const content = 'This note was created by the smoke test.';
-const fileName = `${title}.md`;
+let tempDir;
+let noteService;
 
-try {
+before(() => {
+  tempDir = useTempNotesDir();
+  noteService = require('../src/services/noteService');
+});
+
+after(() => {
+  cleanupTempNotesDir(tempDir);
+});
+
+test('runs the core note workflow from create to delete', () => {
+  const title = `Smoke Test ${Date.now()}`;
+  const content = 'This note was created by the smoke test.';
+  const fileName = `${title}.md`;
   const createdFile = noteService.createNote(title, content);
   assert.strictEqual(createdFile, fileName);
 
@@ -26,11 +38,4 @@ try {
   assert.strictEqual(deletedFile, fileName);
 
   assert.throws(() => noteService.readNote(title), /NOTE_NOT_FOUND/);
-  console.log('Smoke test passed.');
-} catch (error) {
-  if (noteService.listNotes().includes(fileName)) {
-    noteService.deleteNote(title);
-  }
-
-  throw error;
-}
+});

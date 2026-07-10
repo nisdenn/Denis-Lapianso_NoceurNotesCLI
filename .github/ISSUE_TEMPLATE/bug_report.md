@@ -1,9 +1,9 @@
 ---
 name: Bug report
 about: Report something that is not working correctly
-title: "bug: "
+title: 'bug: '
 labels: bug
-assignees: ""
+assignees: ''
 ---
 
 ## Description
@@ -12,9 +12,9 @@ Describe the bug clearly.
 
 ## Steps to Reproduce
 
-1. 
-2. 
-3. 
+1.
+2.
+3.
 
 ## Expected Behavior
 

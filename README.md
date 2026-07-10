@@ -1,6 +1,8 @@
 # Noceur Notes CLI
 
 ![Node.js](https://img.shields.io/badge/Node.js-22.x-339933?logo=node.js&logoColor=white)
+![CI](https://github.com/nisdenn/NoceurNotesCLI/actions/workflows/ci.yml/badge.svg)
+![Coverage](https://img.shields.io/badge/Coverage-80%25%2B-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Status](https://img.shields.io/badge/Status-v1.1.0-success)
 ![Platform](https://img.shields.io/badge/Platform-Terminal-lightgrey)
@@ -10,8 +12,8 @@ Modern Markdown notes manager for the terminal.
 Noceur Notes CLI helps you create, search, list, read, and delete local Markdown notes with a clean Node.js architecture that is easy to extend.
 
 ```text
- _   _                         _   _       _            
-| \ | | ___   ___ ___ _   _ _ __ | \ | | ___ | |_ ___  ___ 
+ _   _                         _   _       _
+| \ | | ___   ___ ___ _   _ _ __ | \ | | ___ | |_ ___  ___
 |  \| |/ _ \ / __/ _ \ | | | '__||  \| |/ _ \| __/ _ \/ __|
 | |\  | (_) | (_|  __/ |_| | |   | |\  | (_) | ||  __/\__ \
 |_| \_|\___/ \___\___|\__,_|_|   |_| \_|\___/ \__\___||___/
@@ -62,6 +64,14 @@ Run the smoke test:
 
 ```bash
 npm test
+```
+
+Run quality checks:
+
+```bash
+npm run lint
+npm run format:check
+npm run coverage
 ```
 
 Notes are saved as Markdown files in:
@@ -118,11 +128,13 @@ NoceurNotesCLI/
 
 ## Documentation
 
+- [Architecture](docs/ARCHITECTURE.md)
 - [Product Requirements](docs/PRD.md)
 - [Software Requirements](docs/SRS.md)
 - [Business Requirements](docs/BRD.md)
 - [Project Structure](docs/PROJECT-STRUCTURE.md)
 - [Tech Stack](docs/TECH-STACK.md)
+- [Architecture Decisions](docs/DECISIONS.md)
 - [AI Assistant Notes](docs/AI-ASSISTANT.md)
 - [Engineering Workflow](docs/ENGINEERING-WORKFLOW.md)
 - [Skills](docs/SKILLS.md)

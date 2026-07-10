@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Added
+
+- ESLint and Prettier quality tooling.
+- Husky and lint-staged pre-commit checks.
+- Unit tests for create, search, delete, and storage behavior.
+- Coverage threshold with `c8`.
+- CI lint and coverage steps.
+
 ## [1.1.0] - 2026-07-10
 
 ### Added
