@@ -2,12 +2,12 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-22.x-339933?logo=node.js&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue)
-![Status](https://img.shields.io/badge/Status-v1.0.0-success)
+![Status](https://img.shields.io/badge/Status-v1.1.0-success)
 ![Platform](https://img.shields.io/badge/Platform-Terminal-lightgrey)
 
 Modern Markdown notes manager for the terminal.
 
-Noceur Notes CLI helps you create, list, read, and delete local Markdown notes with a clean Node.js architecture that is easy to extend.
+Noceur Notes CLI helps you create, search, list, read, and delete local Markdown notes with a clean Node.js architecture that is easy to extend.
 
 ```text
  _   _                         _   _       _            
@@ -29,7 +29,8 @@ npm start
 2. List notes
 3. Read note
 4. Delete note
-5. Exit
+5. Search notes
+6. Exit
 Choose an option:
 ```
 
@@ -37,6 +38,7 @@ Choose an option:
 
 - Create Markdown notes with a title and body.
 - List existing `.md` notes from the `notes/` folder.
+- Search notes by filename with case-insensitive partial matching.
 - Read a note by title or filename.
 - Delete notes with confirmation.
 - Guard note paths against path traversal.
@@ -106,10 +108,13 @@ NoceurNotesCLI/
 ## Roadmap
 
 - [x] v1.0.0 Basic Markdown note CRUD
-- [ ] v1.1.0 Search notes
-- [ ] v1.2.0 Edit notes
-- [ ] v1.3.0 Favorite and archive notes
-- [ ] v2.0.0 Export notes to PDF
+- [x] v1.1.0 Search notes
+- [ ] v1.2.0 Tags
+- [ ] v1.3.0 Favorite notes
+- [ ] v1.4.0 Archive notes
+- [ ] v1.5.0 Statistics
+- [ ] v2.0.0 Markdown preview with styled CLI output
+- [ ] Future Global install with `nnote`
 
 ## Documentation
 
@@ -119,11 +124,14 @@ NoceurNotesCLI/
 - [Project Structure](docs/PROJECT-STRUCTURE.md)
 - [Tech Stack](docs/TECH-STACK.md)
 - [AI Assistant Notes](docs/AI-ASSISTANT.md)
+- [Engineering Workflow](docs/ENGINEERING-WORKFLOW.md)
 - [Skills](docs/SKILLS.md)
 
 ## Contributing
 
 Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+This project follows a lightweight open-source workflow with issues, milestones, pull requests, reviews, and tagged releases.
 
 ## License
 

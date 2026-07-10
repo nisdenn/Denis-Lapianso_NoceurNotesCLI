@@ -38,6 +38,9 @@ function handleChoice(choice) {
       commands.deleteNote(rl, done);
       break;
     case '5':
+      commands.searchNote(rl, done);
+      break;
+    case '6':
       closeApp();
       break;
     default:

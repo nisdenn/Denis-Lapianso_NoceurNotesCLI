@@ -3,4 +3,5 @@ module.exports = {
   listNotes: require('./listNotes'),
   readNote: require('./readNote'),
   deleteNote: require('./deleteNote'),
+  searchNote: require('./searchNote'),
 };

@@ -13,6 +13,11 @@ try {
   const notes = noteService.listNotes();
   assert.ok(notes.includes(fileName));
 
+  assert.ok(noteService.searchNotes('smoke').includes(fileName));
+  assert.ok(noteService.searchNotes('SMOKE').includes(fileName));
+  assert.ok(noteService.searchNotes('Test').includes(fileName));
+  assert.deepStrictEqual(noteService.searchNotes(''), []);
+
   const note = noteService.readNote(title);
   assert.strictEqual(note.fileName, fileName);
   assert.ok(note.content.includes(content));
