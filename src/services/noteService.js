@@ -27,6 +27,18 @@ function listNotes() {
   return storage.listNoteFiles();
 }
 
+function searchNotes(queryInput) {
+  const query = queryInput.trim().toLowerCase();
+
+  if (!query) {
+    return [];
+  }
+
+  return storage
+    .listNoteFiles()
+    .filter((fileName) => fileName.toLowerCase().includes(query));
+}
+
 function readNote(titleOrFileName) {
   const fileName = toFileName(titleOrFileName, NOTE_EXTENSION);
 
@@ -54,6 +66,7 @@ function deleteNote(titleOrFileName) {
 module.exports = {
   createNote,
   listNotes,
+  searchNotes,
   readNote,
   deleteNote,
 };

@@ -19,13 +19,13 @@ Noceur Notes CLI is a terminal-based Markdown notes manager.
 ## v1 Scope
 
 - Create notes.
+- Search notes by filename.
 - List notes.
 - Read notes.
 - Delete notes with confirmation.
 
 ## Future Scope
 
-- Search notes.
 - Edit notes.
 - Favorite and archive notes.
 - Export to PDF.
