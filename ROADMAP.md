@@ -42,8 +42,9 @@ src/storage/fileStorage.js
 
 ## Future Sprints
 
-- v1.2.0 Edit notes.
-- v1.3.0 Tags.
-- v1.4.0 Favorite notes.
-- v1.5.0 Archive notes.
-- v2.0.0 Export PDF.
+- v1.2.0 Tags.
+- v1.3.0 Favorite notes.
+- v1.4.0 Archive notes.
+- v1.5.0 Statistics.
+- v2.0.0 Markdown preview with styled CLI output.
+- Future: global install with `npm install -g noceur-notes-cli` and the `nnote` command.

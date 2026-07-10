@@ -109,9 +109,12 @@ NoceurNotesCLI/
 
 - [x] v1.0.0 Basic Markdown note CRUD
 - [x] v1.1.0 Search notes
-- [ ] v1.2.0 Edit notes
-- [ ] v1.3.0 Favorite and archive notes
-- [ ] v2.0.0 Export notes to PDF
+- [ ] v1.2.0 Tags
+- [ ] v1.3.0 Favorite notes
+- [ ] v1.4.0 Archive notes
+- [ ] v1.5.0 Statistics
+- [ ] v2.0.0 Markdown preview with styled CLI output
+- [ ] Future Global install with `nnote`
 
 ## Documentation
 
@@ -121,6 +124,7 @@ NoceurNotesCLI/
 - [Project Structure](docs/PROJECT-STRUCTURE.md)
 - [Tech Stack](docs/TECH-STACK.md)
 - [AI Assistant Notes](docs/AI-ASSISTANT.md)
+- [Engineering Workflow](docs/ENGINEERING-WORKFLOW.md)
 - [Skills](docs/SKILLS.md)
 
 ## Contributing
