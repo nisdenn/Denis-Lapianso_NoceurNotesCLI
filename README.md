@@ -2,6 +2,7 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-22.x-339933?logo=node.js&logoColor=white)
 ![CI](https://github.com/nisdenn/NoceurNotesCLI/actions/workflows/ci.yml/badge.svg)
+![CodeQL](https://github.com/nisdenn/NoceurNotesCLI/actions/workflows/codeql.yml/badge.svg)
 ![Coverage](https://img.shields.io/badge/Coverage-80%25%2B-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Status](https://img.shields.io/badge/Status-v1.1.0-success)
