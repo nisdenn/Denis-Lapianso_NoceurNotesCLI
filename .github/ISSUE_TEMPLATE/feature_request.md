@@ -1,9 +1,9 @@
 ---
 name: Feature request
 about: Suggest an improvement or new feature
-title: "feat: "
+title: 'feat: '
 labels: enhancement
-assignees: ""
+assignees: ''
 ---
 
 ## Problem
@@ -16,9 +16,9 @@ Describe the feature you want.
 
 ## Acceptance Criteria
 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ]
+- [ ]
+- [ ]
 
 ## Architecture Notes
 

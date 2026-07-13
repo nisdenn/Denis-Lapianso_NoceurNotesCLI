@@ -4,8 +4,13 @@
   "description": "Modern Markdown notes CLI for creating, searching, reading, listing, and deleting local notes.",
   "main": "index.js",
   "scripts": {
+    "coverage": "c8 --check-coverage --lines 80 --functions 80 --branches 70 --statements 80 node --test tests/*.test.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "prepare": "husky",
     "start": "node index.js",
-    "test": "node tests/smoke.test.js"
+    "test": "node --test tests/*.test.js"
   },
   "keywords": [
     "markdown",
@@ -26,5 +31,21 @@
   "homepage": "https://github.com/nisdenn/NoceurNotesCLI#readme",
   "engines": {
     "node": ">=18"
+  },
+  "devDependencies": {
+    "c8": "^11.0.0",
+    "eslint": "^10.6.0",
+    "globals": "^17.7.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.8",
+    "prettier": "^3.9.5"
+  },
+  "lint-staged": {
+    "*.{js,json,md,yml,yaml}": [
+      "prettier --write"
+    ],
+    "*.js": [
+      "eslint"
+    ]
   }
 }
