@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.0] - 2026-07-13
+
+### Added
+
+- Pure tag parser for Markdown notes with normalization and deduplication.
+- Note service helper for extracting tags from note content.
+- Unit tests for tag parsing edge cases and normalization rules.
+
 ## [1.1.1] - 2026-07-13
 
 ### Added

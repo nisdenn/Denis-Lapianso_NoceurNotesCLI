@@ -1,6 +1,7 @@
 const { NOTE_EXTENSION } = require('../config/config');
 const storage = require('../storage/fileStorage');
 const { formatNote, normalizeTitle, toFileName } = require('../utils/formatter');
+const { parseTags } = require('../utils/tagParser');
 
 function createNote(titleInput, contentInput) {
   const title = normalizeTitle(titleInput);
@@ -50,6 +51,10 @@ function readNote(titleOrFileName) {
   };
 }
 
+function getNoteTags(titleOrFileName) {
+  return parseTags(readNote(titleOrFileName).content);
+}
+
 function deleteNote(titleOrFileName) {
   const fileName = toFileName(titleOrFileName, NOTE_EXTENSION);
 
@@ -66,5 +71,6 @@ module.exports = {
   listNotes,
   searchNotes,
   readNote,
+  getNoteTags,
   deleteNote,
 };
