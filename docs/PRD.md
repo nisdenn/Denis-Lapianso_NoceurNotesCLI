@@ -1,31 +1,15 @@
-# Product Requirements Document
+# Product Requirements Document (PRD)
 
-## Product
+## 1. Product Vision
+Create a highly efficient and intuitive CLI / Backend Tool tailored to the user's workflow.
 
-Noceur Notes CLI is a terminal-based Markdown notes manager.
+## 2. Key Features
+- **Responsive Design**: Implementation of core capabilities.
+- **Modern UI/UX**: Implementation of core capabilities.
+- **Clean Code Architecture**: Implementation of core capabilities.
+- **Command Line Interface**: Implementation of core capabilities.
+- **Automated Scripts**: Implementation of core capabilities.
 
-## Target Users
-
-- Developers who want lightweight local notes.
-- Students learning Node.js CLI architecture.
-- Users who prefer plain Markdown files over heavy note apps.
-
-## Goals
-
-- Provide a fast local note workflow.
-- Keep notes portable as `.md` files.
-- Maintain a clean architecture for future features.
-
-## v1 Scope
-
-- Create notes.
-- Search notes by filename.
-- List notes.
-- Read notes.
-- Delete notes with confirmation.
-
-## Future Scope
-
-- Edit notes.
-- Favorite and archive notes.
-- Export to PDF.
+## 3. User Stories
+- As a user, I want to easily install the app via `git clone https://github.com/nisdenn/Denis-Lapianso_NoceurNotesCLI.git` so that I can get started quickly.
+- As a user, I want to run the app using `node index.js` without complex configurations.

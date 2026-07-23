@@ -1,10 +1,5 @@
-# AI Assistant Notes
+# AI Assistant Guidelines
 
-AI assistance was used to accelerate scaffolding, documentation, and review.
-
-Human review remains required before release. Important areas to inspect:
-
-- User-facing CLI flow.
-- Filesystem safety.
-- Test coverage for new behavior.
-- Documentation accuracy.
+- Follow Clean Code principles.
+- Maintain the Node.js architecture.
+- Update README and docs when making significant feature changes.
